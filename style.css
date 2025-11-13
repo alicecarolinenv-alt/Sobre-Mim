@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: #cddef6;
+}
+
+p {
+    font-size: 20px;
+}
+
+/* ======= HEADER ====== */
+header {
+    background-color: #3B6C94;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+header ul {
+    list-style-type: none;
+    font-size: 14px;
+}
+
+header ul li {
+    display: inline;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+    margin: 18px;
+}
+
+header ul li a:hover {
+    color: #4CA6EF;
+}
+
+/* ===== SOBRE MIM ===== */
+.sobre-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px 20px;
+}
+
+#sobre-mim img {
+    border-radius: 180%;
+    border-style: groove;
+    border-color: #4b84b3;
+
+}
+
+#sobre-mim {
+    padding: 36px 20px;
+    text-align: center;
+}
+
+#sobre-mim img {
+    margin-bottom: 50px;
+
+}
+
+#sobre-mim h2 {
+    margin-bottom: 24px;
+    font-size: 40px;
+    gap: 30px;
+
+}
+
+#sobre-mim p {
+    font-size: 20px;
+}
+
+/* ===== INTERESSES===== */
+.card1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px 50px;
+    background-color: #7fa3d4;
+}
+
+#interesses {
+    background-color: #386284;
+    padding: 36px 20px;
+    text-align: justify;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+#interesses h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    height: 300;
+    font-size: 30px;
+}
+
+#interesses img {
+    border-radius: 400%;
+    border-style: double;
+
+}
+
+#interesses p {
+    font-size: 13px;
+}
+
+/* ===== OBJETIVOS ===== */
+.card2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px 50px;
+    background-color: #5478aa;
+}
+
+#objetivos {
+    background-color: #2b4a64;
+    padding: 36px 20px;
+    color: white;
+}
+
+
+#objetivos h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+
+#objetivos p {
+    margin-bottom: 16px;
+    font-size: 20px;
+}
+
+#objetivos ul li {
+    padding-bottom: 1px;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+#objetivos img {
+    border-style: dotted;
+    border-radius: 200%;
+}
+
+/* ===== CONTATOS ==== */
+.card3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #7197cc;
+    border-style: dashed;
+    border-color: #224e72;
+}
+
+#contatos {
+    padding: 36px 20px;
+    color: #fcfcfc;
+
+
+}
+
+#contatos h2 {
+    text-align: center;
+    margin-bottom: 14px;
+    font-size: 25px;
+
+
+}
+
+#contatos p {
+    margin-bottom: 24px;
+    text-align: justify;
+    font-size: 20px;
+}
+
+#contatos a {
+    color: rgb(23, 42, 146);
+    font-size: 13px;
+    padding-top: 12%;
+}
+
+#contatos a:hover {
+    color: rgb(146, 25, 23);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #3B6C94;
+    padding: 36px 20px;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+footer button {
+    padding: 8px 24px;
+    border-radius: 10px;
+}
+
+footer button a {
+    color: #3B6C94;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+footer button a:hover {
+    color: #26435B;
+}
